@@ -1177,7 +1177,7 @@ Single source of truth. No TS constant, no inline CTE values. Drift between code
 **Follow-up**
 
 - AVAX `calibrated=true` with `confidence: LOW` and no published backtest. Either run the calibration backtest (planned July 2026) or flip `calibrated=false` to enforce `UNCALIBRATED` status until validated. AVAX not in `PANEL_L1_CHAINS`, so external visibility nil — flag deferred.
-- One-sided thresholds (`> seuil` only) ignore negative divergences. The rsETH 2026-04-18 cascade showed `tx_ratio=0.7961` (−20.4% below nominal) on ETH which the current logic does not classify as deviation. Composition skew metric (`abs(size_ratio - tx_ratio)`) under consideration for V1.1 panel API enrichment. Not addressed in this entry.
+- One-sided thresholds (`> threshold` only) ignore negative divergences. The rsETH 2026-04-18 cascade showed `tx_ratio=0.7961` (−20.4% below nominal) on ETH which the current logic does not classify as deviation. Composition skew metric (`abs(size_ratio - tx_ratio)`) under consideration for V1.1 panel API enrichment. Not addressed in this entry.
 - POL exposure via panel API in P2 (CCIP/CCTP rollout). At that point the new event-based thresholds will be served publicly. No additional calibration work required, just `PANEL_L1_CHAINS` extension.
 - L2 calibration remains `statistical_arbitrary`. Event-based backtests for L2 deferred to Q3 2026 (would require ground-truth L2 sequencer incidents).
 
