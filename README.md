@@ -5,6 +5,8 @@ date: "2026-05-20"
 audience: [ai-agents, developers, researchers]
 ---
 
+> **Frozen on 2026-12-28 at entry #051 (2026-07-03).** This registry is kept online as a historical record; nothing below this notice has been edited since July 2026. It was published under the name AgentNorthStar by the same single operator as Invarians; it was never an independent body. Several claims below are out of date: the thresholds were not updated after July 2026, the "Certified" labels are withdrawn, and the Solana and Avalanche calibrations scheduled for July 2026 were not done. Current status and new entries (#052 onward): https://invarians.com/calibration
+
 # Invarians, Calibration Publications
 
 > **AgentNorthStar.com** is the Invarians public calibration registry.
