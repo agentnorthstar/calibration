@@ -280,7 +280,7 @@ Any modification of a locked artefact after its lock signature is recorded here,
 | Field | Value |
 |---|---|
 | Modified artefact | `MANIFEST.md` |
-| Prior SHA-256 (Step 3 lock) | `70bded33332d2a116613bf16c81b303dcbb0c0b9d868d303829d4265308ebe85` (16,067 bytes, version 1, ancré OTS) |
+| Prior SHA-256 (Step 3 lock) | `70bded33332d2a116613bf16c81b303dcbb0c0b9d868d303829d4265308ebe85` (16,067 bytes, version 1, OTS-anchored) |
 | New SHA-256 (Step 4-bis lock) | `<MANIFEST.md SHA-256 version 2>` |
 | New byte length | `<bytes>` |
 | Modification | addition of section "Step 4-bis, Bridge State Calibration (ex-ante)" between Step 3 and Final manifest hash, plus this Amendment entry. No prior section is altered. The Final manifest hash version 1 remains the OTS anchor for the Step 3 state of the manifest. |
